@@ -1,42 +1,7 @@
 {
   "username": "shaheeq27",
-  "fetched_at": "2026-12-05T15:39:41.869002+00:00",
+  "fetched_at": "2026-12-06T15:41:32.345080+00:00",
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1854,21 +1819,25 @@
     },
     {
       "date": "2026-12-05",
-      "count": 2,
-      "level": 1
+      "count": 3,
+      "level": 2
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "level": 0
     }
   ],
   "stats": {
-    "total_contributions": 336,
+    "total_contributions": 337,
     "longest_streak": 113,
-    "current_streak": 4,
+    "current_streak": 0,
     "best_day": {
       "date": "2026-04-08",
       "count": 17,
       "level": 4
     },
     "monthly_totals": {
-      "2025-11": 0,
       "2025-12": 0,
       "2026-01": 0,
       "2026-02": 0,
@@ -1881,7 +1850,7 @@
       "2026-09": 102,
       "2026-10": 72,
       "2026-11": 30,
-      "2026-12": 11
+      "2026-12": 12
     }
   }
 }
